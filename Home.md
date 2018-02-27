@@ -10,7 +10,19 @@ It includes links to the standing service, and you can see it in action in this 
 
 And if you're the kind to copy and paste things from emails into terminals:
 
-```curl https://spbnq0bc10.execute-api.us-west-2.amazonaws.com/api/ga4gh/dos/v1/dataobjects/ed703a5d-4705-49a8-9429-5169d9225bbd```
+```
+curl https://spbnq0bc10.execute-api.us-west-2.amazonaws.com/api/ga4gh/dos/v1/dataobjects/ed703a5d-4705-49a8-9429-5169d9225bbd
+```
+
+Or if you'd like to try our Python client:
+
+```
+from ga4gh.dos.client import Client
+client = Client("https://spbnq0bc10.execute-api.us-west-2.amazonaws.com/api/ga4gh/dos/v1/")
+c = client.client
+models = client.models
+c.GetDataObject(data_object_id="ed703a5d-4705-49a8-9429-5169d9225bbd").result()
+```
 
 There are a number of standing issues with the lambda that you can see in the repository. If you're having trouble getting off the ground, please post an issue! We're still working on getting the DSS to properly load the TOPMed data by reference, so stay tuned for that! As Moran mentioned, I've set up a similar service for indexd in our Data Biosphere:
 
