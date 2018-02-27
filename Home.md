@@ -2,6 +2,8 @@ Welcome to the dos-dss-lambda wiki!
 
 Hi everyone!
 
+### Check out the [Example Notebook](https://github.com/DataBiosphere/dos-dss-lambda/blob/master/example-usage.ipynb)!
+
 I have a lambda running over the commons-dev DSS instance that will soon be loaded with the TOPMed data (by reference). If you're itching to try out the DOS methods against a standing service with cloud native URLs, I'm doing my best to keep this repository updated!
 
 https://github.com/DataBiosphere/dos-dss-lambda
@@ -24,7 +26,9 @@ models = client.models
 c.GetDataObject(data_object_id="ed703a5d-4705-49a8-9429-5169d9225bbd").result()
 ```
 
-There are a number of standing issues with the lambda that you can see in the repository. If you're having trouble getting off the ground, please post an issue! We're still working on getting the DSS to properly load the TOPMed data by reference, so stay tuned for that! As Moran mentioned, I've set up a similar service for indexd in our Data Biosphere:
+There are a number of standing issues with the lambda that you can see in the repository. If you're having trouble getting off the ground, please post an issue! Also check out the [Example Notebook](https://github.com/DataBiosphere/dos-dss-lambda/blob/master/example-usage.ipynb)!
+
+We're still working on getting the DSS to properly load the TOPMed data by reference, so stay tuned for that! As Moran mentioned, I've set up a similar service for indexd in our Data Biosphere:
 
 https://github.com/DataBiosphere/dos-indexd-lambda
 
